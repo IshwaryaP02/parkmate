@@ -1,0 +1,6 @@
+{
+  "name": "PARKMATE",
+  "description": "Your parking space has potential. Discover available parking around Chennai or earn from your unused parking space.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
